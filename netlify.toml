@@ -1,0 +1,6 @@
+# Netlify build settings. These override what's set in the Netlify dashboard.
+[build]
+  # `npm run build` also runs "postbuild" (scripts/prerender.mjs) automatically.
+  command = "npm run build"
+  # The folder Netlify deploys.
+  publish = "build"

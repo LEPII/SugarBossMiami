@@ -12,16 +12,18 @@ import Cake5 from "../assets/cakes/cake5.jpg";
 import { PiCakeThin } from "react-icons/pi";
 import { Link } from "react-router-dom";
 import { useLanguage } from "../i18n/LanguageContext";
+import { usePageMeta } from "../seo/usePageMeta";
 
 const Home = () => {
   const { t } = useLanguage();
+  usePageMeta({ ...t.seo.home, path: "/" });
   return (
     <div>
       <section className="hero-section">
         <div className="hero-image-container">
           <img
             src={Hero}
-            alt="Hero Pic"
+            alt={t.home.alt.hero}
             fetchPriority="high"
           />
         </div>
@@ -53,7 +55,7 @@ const Home = () => {
         <div className="services-columns">
           <div className="service-column">
             <div className="service-image-container">
-              <img src={CustomCake} alt="Custom Cake Pic" />
+              <img src={CustomCake} alt={t.home.alt.customCake} loading="lazy" />
             </div>
             <h3 className="service-title">{t.home.customCakesTitle}</h3>
             <p className="service-description">
@@ -65,7 +67,7 @@ const Home = () => {
           </div>
           <div className="service-column">
             <div className="service-image-container">
-              <img src={WeddingCake} alt="Wedding Cake Pic" />
+              <img src={WeddingCake} alt={t.home.alt.weddingCake} loading="lazy" />
             </div>
             <h3 className="service-title">{t.home.weddingCakesTitle}</h3>
             <p className="service-description">
@@ -77,7 +79,7 @@ const Home = () => {
           </div>
           <div className="service-column">
             <div className="service-image-container">
-              <img src={Desserts} alt="Desserts Pic" />
+              <img src={Desserts} alt={t.home.alt.desserts} loading="lazy" />
             </div>
             <h3 className="service-title">{t.home.dessertsTitle}</h3>
             <p className="service-description">
@@ -91,17 +93,17 @@ const Home = () => {
       </section>
 
       <section className="portfolio-section">
-        <h3 className="section-title">{t.home.exploreOur}</h3>
+        <p className="portfolio-kicker">{t.home.exploreOur}</p>
         <h2 className="section-title">{t.home.portfolio}</h2>
         <p className="about-us-text">
           {t.home.portfolioText}
         </p>
         <div className="portfolio-carousel">
-          <img src={Cake1} alt="Hero Pic" />
-          <img src={Cake2} alt="Hero Pic" />
-          <img src={Cake3} alt="Hero Pic" />
-          <img src={Cake4} alt="Hero Pic" />
-          <img src={Cake5} alt="Hero Pic" />
+          <img src={Cake1} alt={t.home.alt.cake1} loading="lazy" />
+          <img src={Cake2} alt={t.home.alt.cake2} loading="lazy" />
+          <img src={Cake3} alt={t.home.alt.cake3} loading="lazy" />
+          <img src={Cake4} alt={t.home.alt.cake4} loading="lazy" />
+          <img src={Cake5} alt={t.home.alt.cake5} loading="lazy" />
         </div>
         <div className="another-carousel"></div>
         <Link to="/gallery" className="portfolio-button btn btn--primary">
@@ -122,7 +124,7 @@ const Home = () => {
             </p>
           </div>
           <div className="about-us-image-container">
-            <img src={Portrait} alt="Portrait Pic" />
+            <img src={Portrait} alt={t.home.alt.portrait} loading="lazy" />
           </div>
         </div>
       </section>
@@ -131,7 +133,7 @@ const Home = () => {
         <h2 className="testimonials-title section-title">{t.home.testimonials}</h2>
         <div className="testimonials-container">
           <div className="testimonial">
-            <img src={Cake4} alt="Hero Pic" />
+            <img src={Cake4} alt={t.home.alt.cake4} loading="lazy" />
             <div className="testimonial-text">
               <p>
                 {t.home.testimonial1}
@@ -140,7 +142,7 @@ const Home = () => {
             </div>
           </div>
           <div className="testimonial">
-            <img src={Cake3} alt="Hero Pic" />
+            <img src={Cake3} alt={t.home.alt.cake3} loading="lazy" />
             <div className="testimonial-text">
               <p>
                 {t.home.testimonial2}

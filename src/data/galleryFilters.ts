@@ -179,6 +179,5 @@ const optionLabelsEs: Record<string, string> = {
   whimsical: "fantasioso",
 };
 
-/** Display label for a filter option slug; slugs stay the internal/URL keys. */
 export const getOptionLabel = (slug: string, language: Language): string =>
   (language === "es" && optionLabelsEs[slug]) || slug.replace(/-/g, " ");

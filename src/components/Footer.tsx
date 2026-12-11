@@ -13,7 +13,7 @@ const Footer: React.FC = () => {
   return (
     <footer className="footer" id="site-footer">
       <div className="footer-column">
-        <img src={logo21} alt="SugarBossMiami Logo" className="footer-logo" />
+        <img src={logo21} alt="SugarBoss Miami logo" loading="lazy" className="footer-logo" />
       </div>
       <div className="footer-column">
         <h2>{t.footer.contact}</h2>
@@ -32,18 +32,21 @@ const Footer: React.FC = () => {
         <div className="social-links">
           <a
             href="https://www.facebook.com/people/Sugar-Boss-Miami/100040251162020/"
+            aria-label="SugarBoss Miami on Facebook"
             target="_blank"
             rel="noopener noreferrer">
             <FaFacebookF className="social-icon" />
           </a>
           <a
             href="https://www.instagram.com/sugarbossmiami/"
+            aria-label="SugarBoss Miami on Instagram"
             target="_blank"
             rel="noopener noreferrer">
             <FaInstagram className="social-icon" />
           </a>
           <a
             href="https://www.tiktok.com/@sugarbossmiami"
+            aria-label="SugarBoss Miami on TikTok"
             target="_blank"
             rel="noopener noreferrer">
             <FaTiktok className="social-icon" />

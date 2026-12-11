@@ -25,7 +25,6 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
     try {
       localStorage.setItem("language", language);
     } catch {
-      // storage unavailable — language still works for this session
     }
   }, [language]);
 

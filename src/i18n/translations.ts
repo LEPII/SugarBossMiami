@@ -44,6 +44,18 @@ const en = {
       "“SugarBossMiami brought our daughter’s birthday to life with a cake that was almost too beautiful to cut. Every detail was stunning, and the flavor was just as unforgettable. From start to finish, the experience felt effortless and personal.”",
     testimonial2:
       "“From the first conversation to the final presentation, SugarBossMiami exceeded every expectation. The custom cake was elegant, creative, and beautifully detailed — pairing perfectly with the red color of my beloved Jeep.”",
+    alt: {
+      hero: "Bundt cake dusted with powdered sugar",
+      customCake: "Chocolate birthday cake decorated with chocolate bars and a number 30 topper",
+      weddingCake: "Three-tier white wedding cake with fresh berries and peonies",
+      desserts: "Strawberry cupcakes with pink frosting and white chocolate drizzle",
+      cake1: "Tiered cake with a green toile design, sugar flowers and kumquats",
+      cake2: "Dessert cups topped with berries and grapes on a dessert table",
+      cake3: "Ombré cake decorated with buttercream flowers",
+      cake4: "Layered chocolate mousse cake topped with blackberries",
+      cake5: "Two-tier rustic naked cake with pine cones",
+      portrait: "Rocio Jurado, chef and owner of SugarBoss Miami",
+    },
   },
   menu: {
     title: "Crafted Cakes",
@@ -81,6 +93,12 @@ const en = {
   faq: {
     title: "Frequently Asked Questions",
   },
+  notFound: {
+    title: "Page Not Found",
+    text: "Sorry, we couldn't find the page you're looking for. It may have moved, or the link may be mistyped.",
+    backHome: "Back to Home",
+    pageTitle: "Page Not Found | SugarBoss Miami",
+  },
   contact: {
     title: "Let's Get In Touch",
   },
@@ -117,6 +135,33 @@ const en = {
       budgetTooHigh: "Budget too high, please contact us directly",
       itemsMin: "Please select at least one item to order",
       otherRequired: 'Please specify the "other" item if "Other" is selected.',
+    },
+  },
+  seo: {
+    home: {
+      title: "SugarBoss Miami | Custom Cakes & Desserts in Miami, FL",
+      description:
+        "SugarBoss Miami creates custom cakes, wedding cakes, cupcakes and specialty desserts in Miami, FL. Handcrafted for birthdays, weddings and every celebration.",
+    },
+    menu: {
+      title: "Cake Menu & Flavors | SugarBoss Miami",
+      description:
+        "Explore SugarBoss Miami's menu of cake flavors, fillings, frostings, cupcakes and specialty desserts. Custom cakes made to order in Miami, FL.",
+    },
+    gallery: {
+      title: "Custom Cake Gallery | SugarBoss Miami",
+      description:
+        "Browse custom birthday cakes, wedding cakes and desserts made by SugarBoss Miami. Filter by event, color and style to find inspiration for your celebration.",
+    },
+    faq: {
+      title: "Custom Cake Ordering FAQ | SugarBoss Miami",
+      description:
+        "Answers about ordering a custom cake from SugarBoss Miami: how far ahead to order, pricing, delivery, pickup, allergies and more.",
+    },
+    contact: {
+      title: "Order a Custom Cake | SugarBoss Miami",
+      description:
+        "Request a custom cake, cupcakes or desserts from SugarBoss Miami. Send your inquiry or call +1 (786) 357-9059. Serving Miami and Miami-Dade County.",
     },
   },
   footer: {
@@ -173,6 +218,18 @@ const es: Translations = {
       "“SugarBossMiami le dio vida al cumpleaños de nuestra hija con un pastel casi demasiado hermoso para cortarlo. Cada detalle fue impresionante y el sabor igual de inolvidable. De principio a fin, la experiencia fue sencilla y personal.”",
     testimonial2:
       "“Desde la primera conversación hasta la presentación final, SugarBossMiami superó todas mis expectativas. El pastel personalizado fue elegante, creativo y lleno de detalles — combinando perfectamente con el color rojo de mi querido Jeep.”",
+    alt: {
+      hero: "Pastel bundt espolvoreado con azúcar glas",
+      customCake: "Pastel de cumpleaños de chocolate decorado con barras de chocolate y un número 30",
+      weddingCake: "Pastel de boda blanco de tres pisos con frutos rojos y peonías",
+      desserts: "Cupcakes de fresa con cobertura rosada y chocolate blanco",
+      cake1: "Pastel de pisos con diseño toile verde, flores de azúcar y kumquats",
+      cake2: "Vasitos de postre con frutos rojos y uvas en una mesa de postres",
+      cake3: "Pastel ombré decorado con flores de buttercream",
+      cake4: "Pastel de mousse de chocolate en capas con moras",
+      cake5: "Pastel rústico semidesnudo de dos pisos con piñas",
+      portrait: "Rocio Jurado, chef y dueña de SugarBoss Miami",
+    },
   },
   menu: {
     title: "Pasteles Artesanales",
@@ -210,6 +267,12 @@ const es: Translations = {
   faq: {
     title: "Preguntas Frecuentes",
   },
+  notFound: {
+    title: "Página No Encontrada",
+    text: "Lo sentimos, no pudimos encontrar la página que buscas. Puede que se haya movido o que el enlace esté mal escrito.",
+    backHome: "Volver al Inicio",
+    pageTitle: "Página No Encontrada | SugarBoss Miami",
+  },
   contact: {
     title: "Ponte en Contacto",
   },
@@ -246,6 +309,33 @@ const es: Translations = {
       budgetTooHigh: "Presupuesto demasiado alto, por favor contáctanos directamente",
       itemsMin: "Por favor selecciona al menos un artículo",
       otherRequired: 'Por favor especifica el artículo si seleccionaste "Otro".',
+    },
+  },
+  seo: {
+    home: {
+      title: "SugarBoss Miami | Pasteles y Postres Personalizados en Miami, FL",
+      description:
+        "SugarBoss Miami crea pasteles personalizados, pasteles de boda, cupcakes y postres especiales en Miami, FL. Hechos a mano para cumpleaños, bodas y toda celebración.",
+    },
+    menu: {
+      title: "Menú y Sabores de Pasteles | SugarBoss Miami",
+      description:
+        "Explora el menú de SugarBoss Miami: sabores de pastel, rellenos, coberturas, cupcakes y postres especiales. Pasteles personalizados por encargo en Miami, FL.",
+    },
+    gallery: {
+      title: "Galería de Pasteles Personalizados | SugarBoss Miami",
+      description:
+        "Mira pasteles de cumpleaños, pasteles de boda y postres hechos por SugarBoss Miami. Filtra por evento, color y estilo para inspirarte para tu celebración.",
+    },
+    faq: {
+      title: "Preguntas Frecuentes sobre Pedidos | SugarBoss Miami",
+      description:
+        "Respuestas sobre cómo pedir un pastel personalizado a SugarBoss Miami: con cuánta anticipación, precios, entrega, recogida, alergias y más.",
+    },
+    contact: {
+      title: "Pide un Pastel Personalizado | SugarBoss Miami",
+      description:
+        "Solicita un pastel personalizado, cupcakes o postres a SugarBoss Miami. Envía tu consulta o llama al +1 (786) 357-9059. Servimos a Miami y el condado de Miami-Dade.",
     },
   },
   footer: {

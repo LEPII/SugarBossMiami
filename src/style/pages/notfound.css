@@ -1,0 +1,22 @@
+.not-found-page {
+  max-width: 700px;
+  min-height: 50vh;
+  margin: 120px auto 60px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.not-found-title {
+  margin-bottom: 20px;
+}
+
+.not-found-text {
+  font-size: 1.3em;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.not-found-button {
+  padding: 15px 35px;
+  font-size: 1.3em;
+}
