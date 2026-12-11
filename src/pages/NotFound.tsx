@@ -6,8 +6,6 @@ import { useLanguage } from "../i18n/LanguageContext";
 const NotFound = () => {
   const { t } = useLanguage();
 
-  // Netlify serves the home page HTML for unknown URLs (status 200), so tell
-  // Google not to index this URL, and drop the canonical so it doesn't point at a real page.
   useEffect(() => {
     document.title = t.notFound.pageTitle;
     const robots = document.createElement("meta");
