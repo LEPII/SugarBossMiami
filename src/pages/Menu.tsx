@@ -2,6 +2,7 @@ import "../style/pages/servicespage.css";
 import { FaCamera } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import { useLanguage } from "../i18n/LanguageContext";
+import { usePageMeta } from "../seo/usePageMeta";
 import { catalogData, type CatalogItem } from "../data/catalogData";
 
 interface MenuCategory {
@@ -28,6 +29,7 @@ const groupedMenuData: MenuCategory[] = Array.from(groupedMap).map(
 
 const Menu: React.FC = () => {
   const { t } = useLanguage();
+  usePageMeta({ ...t.seo.menu, path: "/menu" });
   return (
     <div className="service-container">
       <header className="main-header-section">
@@ -39,7 +41,7 @@ const Menu: React.FC = () => {
         </h2>
       </header>
 
-      <main className="menu-content-area">
+      <div className="menu-content-area">
         {groupedMenuData.map((category, index) => (
           <section key={index} className="menu-category-section">
             <h2 className="category-title">{t.menu.sections[category.title] ?? category.title}</h2>
@@ -68,7 +70,7 @@ const Menu: React.FC = () => {
             </ul>
           </section>
         ))}
-      </main>
+      </div>
       <footer className="menu-footer-section">
         <p className="legend-text">
           <span className="premium-indicator">*</span> {t.menu.premiumLegend}

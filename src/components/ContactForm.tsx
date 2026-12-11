@@ -108,7 +108,6 @@ const ContactForm: React.FC = () => {
     mode: "onTouched",
   });
 
-  // Re-validate fields that already show an error so messages switch language.
   useEffect(() => {
     const fieldsWithErrors = Object.keys(errors) as (keyof FormData)[];
     if (fieldsWithErrors.length) trigger(fieldsWithErrors);

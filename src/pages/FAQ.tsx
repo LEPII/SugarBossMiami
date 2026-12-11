@@ -2,9 +2,11 @@ import { useState } from "react";
 import "../style/pages/FAQ.css"
 import { faqSections } from "../data/faqData";
 import { useLanguage } from "../i18n/LanguageContext";
+import { usePageMeta } from "../seo/usePageMeta";
 
 const FAQ: React.FC = () => {
   const { t, language } = useLanguage();
+  usePageMeta({ ...t.seo.faq, path: "/faq" });
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   const toggle = (index: number) => {

@@ -1,18 +1,16 @@
 import ContactForm from "../components/ContactForm";
-// import ContactImage from "../assets/HeroPic.jpg";
 import "../style/pages/contactpage.css"
 import { useLanguage } from "../i18n/LanguageContext";
+import { usePageMeta } from "../seo/usePageMeta";
 
 const Contact = () => {
   const { t } = useLanguage();
+  usePageMeta({ ...t.seo.contact, path: "/contact" });
   return (
     <div className="contact-page-wrapper">
       <h1>{t.contact.title}</h1>
-      {/* <div className="image-form-container">
-        <img src={ContactImage} alt="Hero Pic" /> */}
         <div className="contact-form-overlay">
           <ContactForm />
-        {/* </div> */}
       </div>
     </div>
   );

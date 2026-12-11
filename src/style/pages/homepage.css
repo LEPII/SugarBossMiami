@@ -243,7 +243,7 @@
   text-align: center;
 }
 
-.portfolio-section h3 {
+.portfolio-section .portfolio-kicker {
   font-size: 1.3em;
   font-family: "Noto Sans Display", sans-serif;
   font-style: italic;

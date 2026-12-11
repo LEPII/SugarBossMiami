@@ -89,7 +89,7 @@ const Navbar = () => {
     <nav ref={navRef} className={`navbar ${scrolled ? "scrolled" : ""}`}>
       <div className="navbar-logo">
         <Link to="/" className="logo-link">
-          <img src={Logo} alt="Hero Pic" />
+          <img src={Logo} alt="SugarBoss Miami logo" />
 
         </Link>
       </div>

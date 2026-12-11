@@ -3,10 +3,12 @@ import { FiChevronDown, FiX, FiTrash2 } from "react-icons/fi";
 import { CiFilter } from "react-icons/ci";
 import { filterCategories, getOptionLabel } from "../data/galleryFilters";
 import { useLanguage } from "../i18n/LanguageContext";
+import { usePageMeta } from "../seo/usePageMeta";
 import { useGalleryFilters } from "../hooks/useGalleryFilters";
 
 const Gallery = () => {
   const { t, language } = useLanguage();
+  usePageMeta({ ...t.seo.gallery, path: "/gallery" });
   const {
     selectedFilters,
     openCategory,
